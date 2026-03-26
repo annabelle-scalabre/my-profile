@@ -1,0 +1,107 @@
+body {
+	background: #ffd5e0;
+	color: #DB3C6C;
+	font-family: "DM Serif Display", serif ;
+	font-size: 15px;
+	line-height: 1.5;
+}
+
+h1 {
+	color: #C31140;
+	font-size: 32px;
+	font-weight: 900;
+}
+
+h2 {
+	color: #D9325F;
+	font-size: 22px;
+	font-weight: 900;
+}
+
+a {
+	font-family: "Poetsen One", serif;
+	text-decoration: none;
+	color: #BF3444;
+	font-weight: 600;
+	font-size: 18px;
+	font-style: italic;
+	transition: color 0.3s ease;
+}
+a:hover {
+	color: black;
+	text-decoration: none;
+}
+
+
+.container {
+	width: 800px;
+	margin: 30px auto;
+}
+
+.card-white {
+	background-color: white;
+	padding: 30px;
+	box-shadow: 15px 15px 35px;
+	border-radius: 50px;
+	border: 1px solid #DB3C6C;
+	margin: 20px;
+	text-align: center;
+}
+
+.img-circle {
+	border-radius: 50%;
+}
+
+.btn-blue {
+	background-color: #BF3444;
+	color: white;
+	padding: 5px 15px;
+	border-radius: 50px;
+}
+
+.btn-blue:hover {
+	background-color: black;
+	color: white;
+
+}
+
+.list-inline {
+	list-style: none;
+	padding-left: 0px;
+}
+
+.list-inline li {
+	display: inline;
+	padding: 20px;
+}
+
+.list-inline i {
+	font-size: 40px;
+	color: #BF3444;
+}
+
+.list-inline i:hover {
+	color: black;
+}
+
+#introduction p {
+	margin-bottom: 40px;
+}
+
+@media (max-width: 960px){
+	.container {
+		width: 700px;
+	}
+}
+
+@media (max-width: 720px){
+	.container {
+		width: 500px;
+	}
+}
+
+@media (max-width: 540px){
+	.container {
+		width: 300px;
+	}
+}
